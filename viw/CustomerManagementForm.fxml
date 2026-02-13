@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="context" prefHeight="452.0" prefWidth="869.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.devstack.pos.controller.CustomerManagementFormController">
+   <children>
+      <Separator layoutX="7.0" layoutY="48.0" prefHeight="4.0" prefWidth="854.0" />
+      <Label layoutX="95.0" layoutY="16.0" style="-fx-text-fill: #099CE0;" text="Customer Managemnt">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Separator layoutX="698.0" layoutY="4.0" orientation="VERTICAL" prefHeight="37.0" prefWidth="0.0" />
+      <Button layoutX="720.0" layoutY="10.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="134.0" style="-fx-background-color: #424B50;" text="Add New Customer" textFill="#e4e2e2">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </Button>
+      <TextField layoutX="21.0" layoutY="65.0" prefHeight="26.0" prefWidth="184.0" promptText="Customer ID" />
+      <TextField layoutX="218.0" layoutY="65.0" prefHeight="26.0" prefWidth="184.0" promptText="Customer Name" />
+      <TextField layoutX="423.0" layoutY="65.0" prefHeight="26.0" prefWidth="202.0" promptText="Customer Slary" />
+      <TextField layoutX="642.0" layoutY="65.0" prefHeight="26.0" prefWidth="195.0" promptText="Customer Address" />
+      <TextField layoutX="14.0" layoutY="105.0" prefHeight="26.0" prefWidth="721.0" promptText="Search Here" />
+      <Button layoutX="743.0" layoutY="106.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="110.0" style="-fx-background-color: #1BA2FA;" text="Save Customer" textFill="#fcf8f8">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <TableView layoutX="21.0" layoutY="144.0" prefHeight="200.0" prefWidth="827.0">
+        <columns>
+          <TableColumn prefWidth="103.20001411437988" text="ID" />
+            <TableColumn prefWidth="172.80001068115234" text="Name" />
+            <TableColumn prefWidth="185.60003662109375" text="Address" />
+            <TableColumn prefWidth="172.80001831054688" text="Salary" />
+            <TableColumn prefWidth="191.20001220703125" text="Tools" />
+        </columns>
+      </TableView>
+      <Button layoutX="7.0" layoutY="3.0" mnemonicParsing="false" onAction="#openDashbordFormOnAction" text="&lt;-Back">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblcompany" layoutX="14.0" layoutY="421.0" prefHeight="18.0" prefWidth="234.0" />
+      <Label fx:id="lblversion" alignment="CENTER_RIGHT" layoutX="618.0" layoutY="421.0" prefHeight="18.0" prefWidth="234.0" />
+   </children>
+</AnchorPane>
